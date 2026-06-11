@@ -1,0 +1,67 @@
+*{
+    grid-gap: 2px;
+    margin: 5px;
+    padding: 5px;
+}
+.padre{
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    grid-row: 1fr 4fr 1fr;
+    grid-template-areas:"header header header"
+                        "menu centro publicidad"
+                        "pie pie pie";
+    background-color: yellow;
+    
+}
+.header{
+    grid-area: header;
+}
+.menu{
+    grid-area: menu;
+}
+.centro{
+    grid-area: centro;
+}
+.publicidad{
+    grid-area: publicidad;
+}
+.pie{
+    grid-area: pie;
+}
+.caja{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-row: 1fr 1fr 1fr 1fr 1fr;
+    grid-template-areas:"con1 con1 con1"
+                        "con2 con3 con3"
+                        "con4 con4 con4"
+                        "con5 con5 con6"
+                        "con7 con7 con7";
+    background-color: yellow;
+}
+.con1{
+    grid-area: con1;
+    background-color: red;
+}
+.con2{
+    grid-area: con2;
+    background-color: red;
+}
+.con3{
+    grid-area: con3;
+}
+.con4{
+    grid-area: con4;
+    background-color: red;
+}
+.con5{
+    grid-area: con5;
+}
+.con6{
+    grid-area: con6;
+    background-color: red;
+}
+.con7{
+    grid-area: con7;
+    background-color: red;
+}
